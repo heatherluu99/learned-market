@@ -7,16 +7,6 @@
 
 [Millbrook Market live demo](https://learned-market-five.vercel.app)
 
-Four interactive views in your browser — the market replayed, firms entering and leaving, 1,591 LLM decisions with their reasoning, and all 42 logged runs. No install, no server.
-
-**A synthetic consumer market built to find out when a simulated buyer can be trusted — and, more often, when it cannot.**
-
-Every phase writes down its question and its failure condition *before* it runs, and reports the answer either way. **Most of the headline results are negative.** Those are the ones worth reading.
-
-> **TL;DR:** We benchmarked LLMs and RL agents against real human scanner panel data (8,499 occasions). The headline result? **Aggregate fidelity is cheap; individual closed-loop fidelity is not.** LLMs drift significantly when their own choices drive their next observations. Policy complexity became valuable without becoming learnable.
-
----
-
 ## System Architecture & RL Dynamics
 
 The environment runs 100 buyers and up to 40 sellers. Everything each side does changes what the other side faces next week.
