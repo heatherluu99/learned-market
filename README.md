@@ -34,33 +34,27 @@ flowchart LR
 
 **State Persistence:** Loyalty (Guadagni & Little, 1983), capital, and the seller set carry across weeks. Only budget and inventory reset.
 
-## Key Empirical Insights
+## Key Empirical Findings
 
-### Insight 1: An LLM buyer is further from real humans than a marginal baseline
+**1. Directional Agreement Fails to Discriminate Calibration Quality**
 
-Tested on 3,289 real purchase occasions (Ecdat::Cracker scanner panel). Every arm got all four mechanism directions right, meaning sign agreement separates none of them.
+Across 3,289 purchase occasions (`Ecdat::Cracker` scanner panel), all evaluated specifications recover the correct directional signs across all four behavioral mechanisms, rendering sign consistency non-discriminative. Under proper predictive and distributional metrics, however, the LLM agent substantially underperforms both a marginal baseline and a conditional choice model:
 
-| Arm | Distance to Humans | Log-Loss |
-|---|---|---|
+| Specification | Distance to Empirical Distribution | Log-Loss |
+| :--- | :---: | :---: |
 | Marginal brand shares | 0.1256 | 1.0696 |
 | Conditional choice model | 0.0404 | 0.7739 |
-| LLM Agent | 0.2448 | 1.8966 |
+| LLM agent | 0.2448 | 1.8966 |
 
-### Insight 2: The Illusion of Aggregate Fidelity
+**2. Aggregate Distributional Fidelity Does Not Imply Individual-Level Validity**
 
-A model that knows nothing about any individual household matches the aggregate choice distribution almost as well as one that knows every household (0.0035 vs. 0.0015) — while being twice as wrong per household. A synthetic-consumer product graded on distributional match can look excellent while carrying zero individual-level validity.
+A marginal specification invariant to household heterogeneity matches aggregate choice shares nearly as closely as an individual-conditional model (0.0035 vs. 0.0015), while incurring roughly twice the household-level error. Evaluating synthetic consumers solely on aggregate distributional fit therefore masks a fundamental lack of individual-level behavioral identification.
 
-### Insight 3: Identifying the Latent Class Bias
+**3. Latent State Tracking in Dynamic Settings Requires Empirical Calibration**
 
-Fitting the LLM Agent against the ground-truth rule over 447 states yields: `agent = −0.219 + 0.954 × rule`.
+In dynamic environments, unobserved latent states are inherently difficult to track and identify through ungrounded simulation alone. Extending LLM agents to sequential decision settings therefore necessitates systematic calibration against real-world empirical data to constrain state drift and preserve out-of-sample validity.
 
-Its comparative statics are right, but its intercept is broken. Adding that one number back recovers 71.6% of the collapse in a closed loop. What survives the correction is a class bias: +0.121 for high-income buyers, −0.063 for low-budget ones.
-
-### Insight 4: Bias is correctable — but only as a map, not a constant
-
-The Agent's gap against humans changes sign depending on the context (e.g., −0.44 for cheap/promoted condiments vs. +0.20 for cheap/unpromoted dairy). A single constant correction is worth nothing (averages to −0.0017). Mapping the bias halves the held-out error (0.0888 → 0.0460).
-
-*(For full details on all 11 phases, including RL baseline failures and memory stability, see [`docs/phase_specifications.md`](docs/phase_specifications.md))*
+> *For full experimental details across all 11 phases—including RL baseline comparisons and memory stability—see [`docs/phase_specifications.md`](docs/phase_specifications.md).*
 
 ## Reproducing the Environment
 
