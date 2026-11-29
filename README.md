@@ -11,6 +11,8 @@
 
 The environment runs 100 buyers and up to 40 sellers. Everything each side does changes what the other side faces next week.
 
+![What runs, and what it is measured against](docs/img/system.svg)
+
 One week is one step. The seller is the only thing with a reward, and this is
 what it sees, chooses, and is paid:
 

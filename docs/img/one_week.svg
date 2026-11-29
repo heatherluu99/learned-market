@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1250 640" width="1250" height="640" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
-  <rect x="0" y="0" width="1250" height="640" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1000" height="520" fill="#ffffff"/>
   <defs>
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/>
@@ -7,92 +7,91 @@
   </defs>
 
   <g fill="#000000" text-anchor="middle">
-    <text x="498" y="70" font-size="13" font-weight="700" letter-spacing="0.12em">WEEK t</text>
-    <text x="1115" y="70" font-size="13" font-weight="700" letter-spacing="0.12em">WEEK t+1</text>
+    <text x="400" y="34" font-size="14" font-weight="700" letter-spacing="0.14em">WEEK t</text>
+    <text x="895" y="34" font-size="14" font-weight="700" letter-spacing="0.14em">WEEK t+1</text>
   </g>
   <g stroke="#000000" stroke-width="1" fill="none">
-    <path d="M 25 84 L 25 92 L 971 92 L 971 84"/>
-    <path d="M 1013 84 L 1013 92 L 1218 92 L 1218 84"/>
+    <path d="M 16 42 L 16 50 L 784 50 L 784 42"/>
+    <path d="M 808 42 L 808 50 L 982 50 L 982 42"/>
   </g>
-  <path d="M 992 104 L 992 348" stroke="#000000" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
+  <path d="M 796 60 L 796 310" stroke="#000000" stroke-width="1" stroke-dasharray="4 4" fill="none"/>
 
-  <g fill="none" stroke="#000000" stroke-width="1.6">
-    <rect x="25"   y="120" width="205" height="210"/>
-    <rect x="272"  y="120" width="205" height="210"/>
-    <rect x="519"  y="120" width="205" height="210"/>
-    <rect x="766"  y="120" width="205" height="210"/>
-    <rect x="1013" y="120" width="205" height="210"/>
+  <g fill="none" stroke="#000000" stroke-width="1.7">
+    <rect x="16"  y="70" width="174" height="222"/>
+    <rect x="214" y="70" width="174" height="222"/>
+    <rect x="412" y="70" width="174" height="222"/>
+    <rect x="610" y="70" width="174" height="222"/>
+    <rect x="808" y="70" width="174" height="222"/>
   </g>
-  <g stroke="#000000" stroke-width="1.6" fill="none" marker-end="url(#a)">
-    <path d="M 232 225 L 264 225"/>
-    <path d="M 479 225 L 511 225"/>
-    <path d="M 726 225 L 758 225"/>
-    <path d="M 973 225 L 1005 225"/>
-    <path d="M 1115 330 L 1115 450 L 374 450 L 374 340"/>
-  </g>
-
-  <g fill="#000000" text-anchor="middle" font-size="13.5" font-weight="700" letter-spacing="0.05em">
-    <text x="127"  y="152">STATE  s<tspan font-size="9.5" dy="3">t</tspan></text>
-    <text x="374"  y="152">ACTION  a<tspan font-size="9.5" dy="3">t</tspan></text>
-    <text x="621"  y="152">THE WEEK RUNS</text>
-    <text x="868"  y="152">REWARD  r<tspan font-size="9.5" dy="3">t</tspan></text>
-    <text x="1115" y="152">STATE  s<tspan font-size="9.5" dy="3">t+1</tspan></text>
-  </g>
-  <g fill="#000000" text-anchor="middle" font-size="10" letter-spacing="0.05em">
-    <text x="127"  y="172">what the seller sees</text>
-    <text x="374"  y="172">posted for the week</text>
-    <text x="621"  y="172">the environment</text>
-    <text x="868"  y="172">the only reward here</text>
-    <text x="1115" y="172">what carries forward</text>
+  <g stroke="#000000" stroke-width="1.7" fill="none" marker-end="url(#a)">
+    <path d="M 192 181 L 206 181"/>
+    <path d="M 390 181 L 404 181"/>
+    <path d="M 588 181 L 602 181"/>
+    <path d="M 786 181 L 800 181"/>
+    <path d="M 895 292 L 895 372 L 301 372 L 301 300"/>
   </g>
 
-  <g fill="#000000" font-size="11.5" text-anchor="start">
-    <text x="41" y="202">loyal_fraction</text>
-    <text x="41" y="224">last_arm</text>
-    <text x="41" y="246">last_profit</text>
-    <text x="41" y="268">season_fraction</text>
-
-    <text x="288" y="202">five price multipliers</text>
-    <text x="288" y="224">0.8×  0.9×  1.0×  1.1×  1.2×</text>
-    <text x="288" y="256">chosen ε-greedy over Q</text>
-    <text x="288" y="278">ε decays 0.5 → 0.05</text>
-
-    <text x="535" y="198">100 buyers attend, or don't</text>
-    <text x="535" y="220">each walks the stalls in</text>
-    <text x="535" y="242">a random order</text>
-    <text x="535" y="264">buys if its draw clears,</text>
-    <text x="535" y="286">it can afford it, stock left</text>
-    <text x="535" y="312" font-weight="700">the buyer earns no reward</text>
-
-    <text x="782" y="206">revenue</text>
-    <text x="782" y="228">− unit_cost × units sold</text>
-    <text x="782" y="250">− fixed weekly cost</text>
-    <text x="782" y="282">scaled ÷ 30 for the network</text>
-
-    <text x="1029" y="202">L ← ρL + (1−ρ)·1{bought}</text>
-    <text x="1029" y="224">capital += r<tspan font-size="9" dy="3">t</tspan></text>
-    <text x="1029" y="246">exit if capital ≤ 0</text>
-    <text x="1029" y="268">entry copies a</text>
-    <text x="1029" y="290">profitable rival</text>
+  <g fill="#000000" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="0.04em">
+    <text x="103" y="100">STATE s<tspan font-size="10.5" dy="3">t</tspan></text>
+    <text x="301" y="100">ACTION a<tspan font-size="10.5" dy="3">t</tspan></text>
+    <text x="499" y="100">THE WEEK RUNS</text>
+    <text x="697" y="100">REWARD r<tspan font-size="10.5" dy="3">t</tspan></text>
+    <text x="895" y="100">STATE s<tspan font-size="10.5" dy="3">t+1</tspan></text>
+  </g>
+  <g fill="#000000" text-anchor="middle" font-size="11.5">
+    <text x="103" y="120">what the seller sees</text>
+    <text x="301" y="120">posted for the week</text>
+    <text x="499" y="120">the environment</text>
+    <text x="697" y="120">the only reward</text>
+    <text x="895" y="120">what carries on</text>
   </g>
 
-  <g fill="#000000" text-anchor="middle">
-    <text x="745" y="441" font-size="12.5">fit Q(s<tspan font-size="9" dy="3">t</tspan><tspan dy="-3">, a</tspan><tspan font-size="9" dy="3">t</tspan><tspan dy="-3">) toward  r</tspan><tspan font-size="9" dy="3">t</tspan><tspan dy="-3"> + 0.9 × max Q(s</tspan><tspan font-size="9" dy="3">t+1</tspan><tspan dy="-3">, ·)      —      γ = 0.9, about a ten-week horizon</tspan></text>
+  <g fill="#000000" font-size="13.5" text-anchor="start">
+    <text x="31" y="152">loyal_fraction</text>
+    <text x="31" y="180">last_arm</text>
+    <text x="31" y="208">last_profit</text>
+    <text x="31" y="236">season_fraction</text>
+
+    <text x="229" y="152">price multiplier</text>
+    <text x="229" y="180">0.8×  0.9×  1.0×</text>
+    <text x="229" y="204">1.1×  1.2×</text>
+    <text x="229" y="238">ε-greedy over Q</text>
+    <text x="229" y="266">ε: 0.5 → 0.05</text>
+
+    <text x="427" y="148">100 buyers shop,</text>
+    <text x="427" y="172">or stay home</text>
+    <text x="427" y="200">each walks the</text>
+    <text x="427" y="224">stalls in random</text>
+    <text x="427" y="248">order and buys if</text>
+    <text x="427" y="272">its draw clears</text>
+
+    <text x="625" y="152">revenue</text>
+    <text x="625" y="180">− unit_cost × sold</text>
+    <text x="625" y="208">− fixed weekly cost</text>
+    <text x="625" y="248">÷ 30 into the</text>
+    <text x="625" y="272">Q-network</text>
+
+    <text x="823" y="152">L ← ρL + (1−ρ)·1{buy}</text>
+    <text x="823" y="180">capital += r<tspan font-size="10" dy="3">t</tspan></text>
+    <text x="823" y="208">exit if capital ≤ 0</text>
+    <text x="823" y="236">a rival may copy in</text>
+    <text x="823" y="264">budget, stock reset</text>
   </g>
 
-  <g fill="none" stroke="#000000" stroke-width="1.6">
-    <rect x="25" y="505" width="1193" height="95"/>
-  </g>
+  <text x="598" y="364" font-size="14" text-anchor="middle" fill="#000000">fit Q(s<tspan font-size="10" dy="3">t</tspan><tspan dy="-3">, a</tspan><tspan font-size="10" dy="3">t</tspan><tspan dy="-3">) toward  r</tspan><tspan font-size="10" dy="3">t</tspan><tspan dy="-3"> + 0.9 × max Q(s</tspan><tspan font-size="10" dy="3">t+1</tspan><tspan dy="-3">, ·)   —   γ = 0.9, a ten-week horizon</tspan></text>
+
+  <g fill="none" stroke="#000000" stroke-width="1.7"><rect x="16" y="402" width="966" height="90"/></g>
   <g stroke="#000000" stroke-width="1" fill="none">
-    <path d="M 25 552 L 1218 552"/>
-    <path d="M 283 505 L 283 600"/>
+    <path d="M 16 447 L 982 447"/>
+    <path d="M 252 402 L 252 492"/>
   </g>
-  <g fill="#000000" font-size="11" font-weight="700" letter-spacing="0.09em" text-anchor="start">
-    <text x="43" y="534">CARRIES ACROSS WEEKS</text>
-    <text x="43" y="581">RESETS EVERY WEEK</text>
+  <g fill="#000000" font-size="12" font-weight="700" letter-spacing="0.08em" text-anchor="start">
+    <text x="32" y="431">CARRIES ACROSS WEEKS</text>
+    <text x="32" y="476">RESETS EVERY WEEK</text>
   </g>
-  <g fill="#000000" font-size="12.5" text-anchor="start">
-    <text x="303" y="534">loyalty · capital · posted price · the seller set · which stall each buyer last chose</text>
-    <text x="303" y="581">budget · inventory          (taste is drawn once per season, not per week)</text>
+  <g fill="#000000" font-size="13.5" text-anchor="start">
+    <text x="270" y="431">loyalty · capital · posted price · the seller set · each buyer's last stall</text>
+    <text x="270" y="476">budget · inventory</text>
+    <text x="430" y="476">taste is drawn once per season, not per week</text>
   </g>
 </svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 790" width="1000" height="790" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="1000" height="790" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/>
+    </marker>
+  </defs>
+
+  <rect x="14" y="14" width="972" height="748" fill="none" stroke="#000000" stroke-width="1.6" stroke-dasharray="7 5"/>
+  <text x="500" y="48" font-size="17" font-weight="700" letter-spacing="0.09em" text-anchor="middle" fill="#000000">MILLBROOK MARKET — ONE RUN</text>
+
+  <g fill="#f4f4f4" stroke="#000000" stroke-width="1.6">
+    <rect x="42"  y="70" width="432" height="90"/>
+    <rect x="510" y="70" width="432" height="90"/>
+  </g>
+  <g fill="#000000" text-anchor="middle">
+    <text x="258" y="96" font-size="14.5" font-weight="700" letter-spacing="0.04em">SELLER AGENTS</text>
+    <text x="258" y="119" font-size="12.5">up to 40 stalls, each setting its own price</text>
+    <text x="258" y="140" font-size="12.5">hill-climb · ε-greedy · UCB1 · LinUCB · Q-network</text>
+    <text x="726" y="96" font-size="14.5" font-weight="700" letter-spacing="0.04em">MARKET ENVIRONMENT</text>
+    <text x="726" y="119" font-size="12.5">who turns up · which stalls get noticed</text>
+    <text x="726" y="140" font-size="12.5">promotions · inventory · the budget wall</text>
+  </g>
+
+  <rect x="42" y="184" width="900" height="348" fill="none" stroke="#000000" stroke-width="1.6"/>
+  <text x="492" y="212" font-size="14.5" font-weight="700" letter-spacing="0.04em" text-anchor="middle" fill="#000000">BUYER AGENTS — 100 of them</text>
+
+  <rect x="70" y="226" width="844" height="74" fill="#f4f4f4" stroke="#000000" stroke-width="1.3"/>
+  <g fill="#000000" text-anchor="start">
+    <text x="86" y="248" font-size="11.5" font-weight="700" letter-spacing="0.08em">WHAT A BUYER IS SHOWN</text>
+    <text x="86" y="270" font-size="12.5">class · price · premium? · streak at this stall · bought so far today · spent today · season · its own buying rate</text>
+    <text x="86" y="291" font-size="12.5">NOT shown: its own taste draw, its remaining budget, its price sensitivity — which is why imitation has a floor</text>
+  </g>
+  <path d="M 492 300 L 492 312" stroke="#000000" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+
+  <g fill="#ffffff" stroke="#000000" stroke-width="1.6">
+    <rect x="70"  y="318" width="272" height="104"/>
+    <rect x="356" y="318" width="272" height="104"/>
+    <rect x="642" y="318" width="272" height="104"/>
+  </g>
+  <g fill="#000000" text-anchor="middle">
+    <text x="206" y="345" font-size="13.5" font-weight="700" letter-spacing="0.04em">HAND-WRITTEN RULE</text>
+    <text x="206" y="370" font-size="12.5">P = sigmoid((U − 2) / τ)</text>
+    <text x="206" y="394" font-size="12.5">the reference policy</text>
+    <text x="492" y="345" font-size="13.5" font-weight="700" letter-spacing="0.04em">DISTILLED NETWORK</text>
+    <text x="492" y="370" font-size="12.5">64 × 2 MLP, fitted to the</text>
+    <text x="492" y="394" font-size="12.5">rule's own probabilities</text>
+    <text x="778" y="345" font-size="13.5" font-weight="700" letter-spacing="0.04em">LLM AGENT</text>
+    <text x="778" y="370" font-size="12.5">gpt-oss:20b · gpt-oss-120b</text>
+    <text x="778" y="394" font-size="12.5">a prompt in, a number out</text>
+  </g>
+  <g stroke="#000000" stroke-width="1.6" fill="none" marker-end="url(#a)">
+    <path d="M 206 422 L 206 440"/>
+    <path d="M 492 422 L 492 440"/>
+    <path d="M 778 422 L 778 440"/>
+  </g>
+
+  <rect x="70" y="446" width="844" height="46" fill="#f4f4f4" stroke="#000000" stroke-width="1.3"/>
+  <g fill="#000000" text-anchor="middle">
+    <text x="492" y="466" font-size="11.5" font-weight="700" letter-spacing="0.08em">ALL THREE RETURN THE SAME THING</text>
+    <text x="492" y="484" font-size="12.5">P(buy one unit at this stall) — which is what makes them swappable, and comparable</text>
+  </g>
+  <text x="492" y="516" font-size="12.5" text-anchor="middle" fill="#000000">No buyer sees, messages or learns from another. One buyer reaches another only through price, stock, and which stalls survive.</text>
+
+  <rect x="42" y="556" width="900" height="70" fill="#f4f4f4" stroke="#000000" stroke-width="1.6"/>
+  <g fill="#000000" text-anchor="middle">
+    <text x="492" y="582" font-size="14.5" font-weight="700" letter-spacing="0.04em">WEEKLY SETTLEMENT</text>
+    <text x="492" y="606" font-size="12.5">units sold · revenue · profit = revenue − unit cost × sold − fixed weekly cost · capital += profit · exit at zero · a profitable stall may be copied</text>
+  </g>
+
+  <rect x="42" y="650" width="900" height="80" fill="none" stroke="#000000" stroke-width="1.6"/>
+  <g fill="#000000" text-anchor="middle">
+    <text x="492" y="676" font-size="14.5" font-weight="700" letter-spacing="0.04em">WHAT THE RUN PRODUCES</text>
+    <text x="492" y="699" font-size="12.5">one trajectory per buyer, over 22–110 weeks — not one answer per prompt</text>
+    <text x="492" y="720" font-size="12.5">graded against the rule it replaced (controlled) and 8,499 real purchase occasions (empirical)</text>
+  </g>
+
+  <path d="M 42 591 L 26 591 L 26 115 L 36 115" stroke="#000000" stroke-width="1.6" fill="none" marker-end="url(#a)"/>
+  <text x="0" y="0" font-size="11.5" fill="#000000" text-anchor="middle" transform="translate(18,353) rotate(-90)">next week</text>
+</svg>
