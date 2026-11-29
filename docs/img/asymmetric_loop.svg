@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" width="920" height="620" font-family="Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect x="0" y="0" width="920" height="620" fill="#ffffff"/>
+  <g fill="none" stroke="#000000" stroke-width="1.6">
+    <rect x="40" y="40" width="840" height="385"/>
+    <rect x="40" y="465" width="840" height="115"/>
+  </g>
+  <g stroke="#000000" stroke-width="1" fill="none">
+    <path d="M 170 40 L 170 425"/>
+    <path d="M 525 40 L 525 425"/>
+    <path d="M 40 105 L 880 105"/>
+    <path d="M 40 190 L 880 190"/>
+    <path d="M 40 260 L 880 260"/>
+    <path d="M 40 330 L 880 330"/>
+    <path d="M 270 465 L 270 580"/>
+    <path d="M 40 522 L 880 522"/>
+  </g>
+
+  <g fill="#000000" text-anchor="middle">
+    <text x="347" y="72" font-size="15" font-weight="700" letter-spacing="0.06em">SELLER</text>
+    <text x="347" y="92" font-size="12">a reinforcement learner</text>
+    <text x="702" y="72" font-size="15" font-weight="700" letter-spacing="0.06em">BUYER</text>
+    <text x="702" y="92" font-size="12">a stateful policy</text>
+  </g>
+
+  <g fill="#000000" font-size="11" font-weight="700" letter-spacing="0.09em" text-anchor="start">
+    <text x="58" y="152">STATE</text>
+    <text x="58" y="230">ACTION</text>
+    <text x="58" y="300">REWARD</text>
+    <text x="58" y="383">LEARNS</text>
+    <text x="58" y="497">CARRIES ACROSS WEEKS</text>
+    <text x="58" y="554">RESETS EVERY WEEK</text>
+  </g>
+
+  <g fill="#000000" font-size="12.5" text-anchor="start">
+    <text x="192" y="141">loyal fraction · last arm</text>
+    <text x="192" y="163">last profit · season fraction</text>
+    <text x="547" y="141">budget · taste · loyalty</text>
+    <text x="547" y="163">what it has already bought today</text>
+
+    <text x="192" y="230">price multiplier, 0.8× to 1.2×</text>
+    <text x="547" y="230">buy one unit, or don't</text>
+
+    <text x="192" y="289">weekly profit</text>
+    <text x="192" y="311">γ = 0.9, about a ten-week horizon</text>
+    <text x="547" y="289" font-size="14" font-weight="700">none</text>
+    <text x="547" y="311">there is nothing to maximise</text>
+
+    <text x="192" y="369">ε-greedy · UCB1 · LinUCB</text>
+    <text x="192" y="391">Q-network on discounted return</text>
+    <text x="547" y="369">nothing. It is a hand-written rule,</text>
+    <text x="547" y="391">a distilled network, or an LLM</text>
+
+    <text x="292" y="497">loyalty (Guadagni &amp; Little, 1983) · capital · posted price · the seller set</text>
+    <text x="292" y="554">budget · inventory</text>
+  </g>
+</svg>

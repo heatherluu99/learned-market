@@ -81,26 +81,15 @@ The Agent's gap against humans changes sign depending on the context (e.g., −0
 
 *(For full details on all 11 phases, including RL baseline failures and memory stability, see [`docs/phase_specifications.md`](docs/phase_specifications.md))*
 
-## System Architecture & RL Dynamics
+## How it works
 
 The environment runs 100 buyers and up to 40 sellers. Everything each side does changes what the other side faces next week.
 
-```mermaid
-flowchart LR
-  B["BUYER (Agent)<br/>budget, taste, memory"]
-  S["SELLER (Environment)<br/>posted price, capital"]
-  L["SELLER LEARNS<br/>hill-climb, bandit, Q-network"]
-  E["MARKET DYNAMICS<br/>entry / exit based on capital"]
-
-  B -- "Action: Buy/Skip" --> S
-  S -- "Reward: Profit" --> L
-  L -- "State Update: New Price" --> B
-  S -- "Survival" --> E
-  E -- "Observation: Available Shelf" --> B
-  B -- "State Update: Loyalty" --> B
-```
+![One week of the loop](docs/img/architecture.svg)
 
 ### The Asymmetric Learning Loop
+
+![What each side carries](docs/img/asymmetric_loop.svg)
 
 **Sellers (Reinforcement Learners):** Optimize for long-horizon return. Action space is discrete price multipliers. Policy is updated via Q-learning (γ = 0.9, ~10-week horizon), balancing exploration (ε-greedy, UCB1, LinUCB) with exploitation.
 
